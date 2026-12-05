@@ -149,6 +149,12 @@ Planned next:
 - complete create, edit and delete flows for every property type on the portal;
 - course content and completion states on the learning platform.
 
+## Use of AI
+
+I used AI as a support tool during development: to compare test strategies, weigh trade-offs in how the suite is organized and review my own ideas before committing to them. It worked like a sparring partner for thinking, not as the author of the project.
+
+In the parts I was responsible for, the decisions were mine: the suite structure, the test strategy, the pipeline and the reports came from my own analysis and were validated by me together with the team. Every suggestion was evaluated, adapted or discarded based on what made sense for the project, and I understand and can explain every part of what was built.
+
 ## Privacy
 
 This project belongs to CRECI-SP's testing work and is published here at a descriptive level only. Application URLs, access tokens, user names, test accounts, test data, logos and pipeline configuration are not published. Internal systems are described by their function, not by name.

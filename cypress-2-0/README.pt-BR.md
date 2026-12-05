@@ -149,6 +149,12 @@ Próximos passos planejados:
 - fluxos completos de criação, edição e exclusão para todos os tipos de imóvel no portal;
 - conteúdos de cursos e estados de conclusão na plataforma de ensino.
 
+## Uso de inteligência artificial
+
+Usei inteligência artificial como ferramenta de apoio no desenvolvimento: para comparar estratégias de teste, pesar trade-offs na organização da suíte e revisar as minhas próprias ideias antes de me comprometer com elas. Ela funcionou como um parceiro de discussão, não como autora do projeto.
+
+Nas partes sob minha responsabilidade, as decisões foram minhas: a estrutura da suíte, a estratégia de testes, o pipeline e os relatórios partiram da minha análise e foram validados por mim junto à equipe. Cada sugestão foi avaliada, adaptada ou descartada conforme o que fazia sentido para o projeto, e entendo e sei explicar cada parte do que foi construído.
+
 ## Privacidade
 
 Este projeto faz parte do trabalho de testes do CRECI-SP e está publicado aqui apenas em nível descritivo. URLs das aplicações, tokens de acesso, nomes de usuários, contas e massas de teste, logotipos e a configuração do pipeline não são publicados. Sistemas internos são descritos pela função, e não pelo nome.

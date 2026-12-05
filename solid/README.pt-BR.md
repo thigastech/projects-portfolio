@@ -130,6 +130,12 @@ Próximos passos:
 - revisar o aviso de privacidade com o responsável pelos dados e definir um prazo de retenção para os contatos;
 - usuários administrativos individuais com trilha de auditoria e um painel de gestão de produtos.
 
+## Uso de inteligência artificial
+
+Usei inteligência artificial como ferramenta de apoio no desenvolvimento: para comparar abordagens entre Angular e Flask, pesar trade-offs e revisar as minhas próprias ideias antes de me comprometer com elas. Ela funcionou como um parceiro de discussão, não como autora do projeto.
+
+As decisões foram minhas: o problema, o escopo, a arquitetura e as regras partiram da minha análise e foram validados por mim. Cada sugestão foi avaliada, adaptada ou descartada conforme o que fazia sentido para o projeto, e entendo e sei explicar cada parte do que foi construído.
+
 ## Privacidade
 
 Os dados e as imagens do catálogo são itens fictícios de demonstração. Registros de contato, tokens, arquivos de ambiente e bancos de dados nunca são versionados. Esta página descreve o projeto apenas em nível de arquitetura.

@@ -27,9 +27,7 @@ The front end is a React single-page app. The back end is Supabase (PostgreSQL, 
 
 ## Problem
 
-- Services, rehearsals, songs, keys and availability change every week, and the whole team needs the same version.
-- The first prototype stored data in the browser, so each person saw only their own copy.
-- Different people need different permissions: members confirm their own schedule, coordinators build schedules, and one administrator manages access.
+The worship team's schedules, setlists, song keys and availability were scattered across messages and separate notes. There was a need to organize this information better and keep it all in one place, and that is where the idea for the project came from.
 
 ## Solution
 
@@ -154,6 +152,12 @@ Next:
 - roll the app out to the whole team;
 - enable leaked-password protection when the app goes to wider use;
 - automate the backup copy from production to staging, done manually today.
+
+## Use of AI
+
+I used AI as a support tool during development: to compare options, weigh trade-offs in the data model and access rules, and question my own ideas before committing to them. It worked like a sparring partner for thinking, not as the author of the project.
+
+The decisions were mine: the problem, the scope, the architecture and the rules came from my own analysis and were validated by me. Every suggestion was evaluated, adapted or discarded based on what made sense for the project, and I understand and can explain every part of what was built.
 
 ## Privacy
 

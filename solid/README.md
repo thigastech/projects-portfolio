@@ -130,6 +130,12 @@ Next:
 - review the privacy notice with the person responsible for the data and define a retention period for contacts;
 - individual admin users with an audit trail and a product management panel.
 
+## Use of AI
+
+I used AI as a support tool during development: to compare approaches between Angular and Flask, weigh trade-offs and review my own ideas before committing to them. It worked like a sparring partner for thinking, not as the author of the project.
+
+The decisions were mine: the problem, the scope, the architecture and the rules came from my own analysis and were validated by me. Every suggestion was evaluated, adapted or discarded based on what made sense for the project, and I understand and can explain every part of what was built.
+
 ## Privacy
 
 Catalog data and images are fictitious demo items. Contact records, tokens, environment files and databases are never versioned. This page describes the project at an architectural level only.

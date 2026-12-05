@@ -1,6 +1,6 @@
 # Finansee
 
-> Private, secure personal finance control. Invite-only web app built with Next.js and Supabase.
+> Personal finance control. Web app for a selected group of users, built with Next.js and Supabase.
 > Português: [README.pt-BR.md](README.pt-BR.md)
 
 | | |
@@ -15,21 +15,17 @@
 
 **290** automated tests in 15 suites · **13** versioned database migrations · **100%** of tables with RLS forced · **~3** weeks from MVP to production
 
-- **Security in depth.** RLS forced on every table, queries run with the user's own token and the session lives in an `HttpOnly` cookie. Reviewed against the OWASP Top 10.
-- **Layered architecture.** Screens → typed API client → REST API → services → pure domain rules → data. The same Zod schemas validate the form and the request.
+- **Security first.** Every change is reviewed and tested for security, guided by the OWASP Top 10.
+- **Layered architecture.** Each layer has a single responsibility and only knows the one below it.
 - **Delivery discipline.** Lint, type check, tests, dependency audit and build on every push; semantic versioning, Conventional Commits and a changelog.
 
 ## Overview
 
-Finansee lets a small, closed group of people manage their personal finances in one place: transactions, recurring bills, cards, savings goals and reports. Each person has a single consolidated account with an **actual balance** and a **projected balance** for every month. There is no public sign-up; accounts are created only through invitations sent by the administrator.
+Finansee lets a selected group of users manage their personal finances in one place: transactions, recurring bills, cards, savings goals and reports. Each person has a single consolidated account with an **actual balance** and a **projected balance** for every month. There is no public sign-up; accounts are created only through invitations sent by the administrator.
 
 ## Problem
 
-Personal finances are spread across what was paid, what is still due, monthly recurring bills, cards and savings targets. Bringing all of that together is useful only if the data stays private:
-
-- no user can read another user's data, including the administrator;
-- the browser must not store passwords, sessions or financial data;
-- the app must work without connecting to any real bank account.
+Personal finances live in different places: what was paid, what is due, recurring bills, cards and goals. The goal was to bring it all together in one place.
 
 ## Solution
 
@@ -135,6 +131,12 @@ Planned next:
 - credit card statements and installments;
 - bank statement import (OFX/CSV) with category suggestions;
 - interface tests with Playwright and a WCAG AA accessibility audit.
+
+## Use of AI
+
+I used AI as a support tool in the planning stage: to compare stack options, weigh trade-offs and question my own ideas before committing to them. It worked like a sparring partner for thinking, not as the author of the project.
+
+The decisions were mine: the problem, the scope, the architecture and the rules came from my own analysis and were validated by me. Every suggestion was evaluated, adapted or discarded based on what made sense for the project, and I understand and can explain every part of what was built.
 
 ## Privacy
 

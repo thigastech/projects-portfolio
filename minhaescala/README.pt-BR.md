@@ -27,9 +27,7 @@ O front-end é uma SPA em React. O back-end é o Supabase (PostgreSQL, Auth, Rea
 
 ## Problema
 
-- Cultos, ensaios, músicas, tons e disponibilidade mudam toda semana, e a equipe inteira precisa da mesma versão.
-- O primeiro protótipo guardava os dados no navegador, então cada pessoa via só a própria cópia.
-- Pessoas diferentes precisam de permissões diferentes: integrantes confirmam a própria escala, coordenadores montam as escalas e um administrador gerencia os acessos.
+As escalas, os repertórios, os tons das músicas e a disponibilidade da equipe de louvor ficavam espalhados entre mensagens e anotações separadas. Havia a necessidade de organizar melhor essas informações e reunir tudo num só lugar, e foi daí que surgiu a ideia do projeto.
 
 ## Solução
 
@@ -154,6 +152,12 @@ Próximos passos:
 - levar o app para toda a equipe;
 - ligar a proteção contra senhas vazadas quando o app for para uso amplo;
 - automatizar a cópia de backup da produção para o staging, hoje feita manualmente.
+
+## Uso de inteligência artificial
+
+Usei inteligência artificial como ferramenta de apoio no desenvolvimento: para comparar opções, pesar trade-offs no modelo de dados e nas regras de acesso e questionar as minhas próprias ideias antes de me comprometer com elas. Ela funcionou como um parceiro de discussão, não como autora do projeto.
+
+As decisões foram minhas: o problema, o escopo, a arquitetura e as regras partiram da minha análise e foram validados por mim. Cada sugestão foi avaliada, adaptada ou descartada conforme o que fazia sentido para o projeto, e entendo e sei explicar cada parte do que foi construído.
 
 ## Privacidade
 

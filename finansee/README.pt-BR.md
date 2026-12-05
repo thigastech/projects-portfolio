@@ -1,6 +1,6 @@
 # Finansee
 
-> Controle financeiro pessoal, privado e seguro. Aplicação web com acesso por convite, feita com Next.js e Supabase.
+> Controle financeiro pessoal. Aplicação web para um grupo selecionado de usuários, feita com Next.js e Supabase.
 > English: [README.md](README.md)
 
 | | |
@@ -15,21 +15,17 @@
 
 **290** testes automatizados em 15 suítes · **13** migrações versionadas do banco · **100%** das tabelas com RLS forçado · **~3** semanas do MVP à produção
 
-- **Segurança em camadas.** RLS forçado em todas as tabelas, consultas com o token do próprio usuário e sessão em cookie `HttpOnly`. Revisado com base no OWASP Top 10.
-- **Arquitetura em camadas.** Telas → cliente tipado → API REST → serviços → regras de domínio puras → dados. Os mesmos schemas Zod validam o formulário e a requisição.
+- **Segurança como prioridade.** Toda alteração é revisada e testada quanto à segurança, tendo o OWASP Top 10 como referência.
+- **Arquitetura em camadas.** Cada camada tem uma única responsabilidade e só conhece a camada abaixo.
 - **Disciplina de entrega.** Lint, tipos, testes, auditoria de dependências e build a cada push; versionamento semântico, Conventional Commits e changelog.
 
 ## Visão geral
 
-O Finansee permite que um grupo pequeno e fechado de pessoas organize as finanças pessoais num só lugar: lançamentos, contas recorrentes, cartões, metas e relatórios. Cada pessoa tem uma única conta consolidada, com **saldo efetivo** e **saldo projetado** em cada mês. Não há cadastro público; as contas só são criadas por convite do administrador.
+O Finansee permite que um grupo selecionado de usuários organize as finanças pessoais num só lugar: lançamentos, contas recorrentes, cartões, metas e relatórios. Cada pessoa tem uma única conta consolidada, com **saldo efetivo** e **saldo projetado** em cada mês. Não há cadastro público; as contas só são criadas por convite do administrador.
 
 ## Problema
 
-As finanças pessoais ficam espalhadas entre o que já foi pago, o que ainda vai vencer, as contas que se repetem todo mês, os cartões e as metas. Reunir tudo isso só faz sentido se os dados continuarem privados:
-
-- nenhum usuário pode ler os dados de outro, nem o administrador;
-- o navegador não pode guardar senhas, sessões ou dados financeiros;
-- o app precisa funcionar sem se conectar a nenhuma conta bancária real.
+As finanças pessoais ficam espalhadas: o que foi pago, o que vai vencer, contas recorrentes, cartões e metas. O objetivo era reunir tudo num só lugar.
 
 ## Solução
 
@@ -135,6 +131,12 @@ Próximos passos planejados:
 - faturas do cartão de crédito e parcelamentos;
 - importação de extrato (OFX/CSV) com sugestão de categoria;
 - testes de interface com Playwright e auditoria de acessibilidade WCAG AA.
+
+## Uso de inteligência artificial
+
+Usei inteligência artificial como ferramenta de apoio na fase de planejamento: para comparar opções de stack, pesar trade-offs e questionar as minhas próprias ideias antes de me comprometer com elas. Ela funcionou como um parceiro de discussão, não como autora do projeto.
+
+As decisões foram minhas: o problema, o escopo, a arquitetura e as regras partiram da minha análise e foram validados por mim. Cada sugestão foi avaliada, adaptada ou descartada conforme o que fazia sentido para o projeto, e entendo e sei explicar cada parte do que foi construído.
 
 ## Privacidade
 
