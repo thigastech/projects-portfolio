@@ -55,7 +55,7 @@
               <span class="status status--live"><span data-l="en">In production · v1.2</span><span data-l="pt">Em produção · v1.2</span></span>
             </p>
             <h1 class="case-hero__title reveal" style="--d:.05s">Finansee</h1>
-            <p class="case-hero__sub reveal" style="--d:.1s"><span data-l="en">Private, secure personal finance control.</span><span data-l="pt">Controle financeiro pessoal, privado e seguro.</span></p>
+            <p class="case-hero__sub reveal" style="--d:.1s"><span data-l="en">Personal finance control.</span><span data-l="pt">Controle financeiro pessoal.</span></p>
             <p class="case-hero__summary reveal" style="--d:.15s">
               <span data-l="en">Invite-only web app where each person tracks income, expenses, recurring bills, cards and savings goals in one account, with actual and projected balance per month.</span><span data-l="pt">Aplicação web com acesso por convite em que cada pessoa controla receitas, despesas, contas recorrentes, cartões e metas numa única conta, com saldo efetivo e projetado por mês.</span>
             </p>
@@ -63,7 +63,7 @@
           <dl class="facts reveal" style="--d:.2s">
             <div class="facts__row"><dt><span data-l="en">Role</span><span data-l="pt">Papel</span></dt><dd><span data-l="en">Solo: product, design, front-end, API, database and security</span><span data-l="pt">Individual: produto, design, front-end, API, banco e segurança</span></dd></div>
             <div class="facts__row"><dt><span data-l="en">Period</span><span data-l="pt">Período</span></dt><dd><span data-l="en">Nov – Dec 2026</span><span data-l="pt">nov. – dez. 2026</span></dd></div>
-            <div class="facts__row"><dt><span data-l="en">Audience</span><span data-l="pt">Público</span></dt><dd><span data-l="en">An invite-only group of users</span><span data-l="pt">Grupo de usuários com acesso por convite</span></dd></div>
+            <div class="facts__row"><dt><span data-l="en">Audience</span><span data-l="pt">Público</span></dt><dd><span data-l="en">A selected group of users</span><span data-l="pt">Grupo selecionado de usuários</span></dd></div>
             <div class="facts__row"><dt>Stack</dt><dd>Next.js 16 · React 19 · TypeScript · Supabase</dd></div>
           </dl>
         </div>
@@ -80,6 +80,7 @@
           <li><a class="toc__link" href="#features"><span data-l="en">Features</span><span data-l="pt">Funcionalidades</span></a></li>
           <li><a class="toc__link" href="#architecture"><span data-l="en">Architecture</span><span data-l="pt">Arquitetura</span></a></li>
           <li><a class="toc__link" href="#contribution"><span data-l="en">Contribution</span><span data-l="pt">Contribuição</span></a></li>
+          <li><a class="toc__link" href="#ai"><span data-l="en">Use of AI</span><span data-l="pt">Uso de IA</span></a></li>
           <li><a class="toc__link" href="#challenges"><span data-l="en">Challenges</span><span data-l="pt">Desafios</span></a></li>
           <li><a class="toc__link" href="#results"><span data-l="en">Results</span><span data-l="pt">Resultados</span></a></li>
           <li><a class="toc__link" href="#docs"><span data-l="en">Technical docs</span><span data-l="pt">Documentação</span></a></li>
@@ -91,8 +92,8 @@
           <div class="block__head reveal"><span class="block__num" aria-hidden="true"></span><h2 class="block__title"><span data-l="en">At a glance</span><span data-l="pt">Em destaque</span></h2></div>
           <div class="figures reveal"><div class="figure"><span class="figure__value">290</span><span class="figure__label"><span data-l="en">automated tests in 15 suites</span><span data-l="pt">testes automatizados em 15 suítes</span></span></div><div class="figure"><span class="figure__value">13</span><span class="figure__label"><span data-l="en">versioned database migrations</span><span data-l="pt">migrações versionadas do banco</span></span></div><div class="figure"><span class="figure__value">100%</span><span class="figure__label"><span data-l="en">of tables with RLS forced</span><span data-l="pt">das tabelas com RLS forçado</span></span></div><div class="figure"><span class="figure__value">~3</span><span class="figure__label"><span data-l="en">weeks from MVP to production</span><span data-l="pt">semanas do MVP à produção</span></span></div></div>
           <ul class="keypoints reveal">
-            <li class="keypoint"><span class="keypoint__title"><span data-l="en">Security in depth</span><span data-l="pt">Segurança em camadas</span></span><span class="keypoint__text"><span data-l="en">RLS forced on every table, queries run with the user's own token and the session lives in an <code>HttpOnly</code> cookie. Reviewed against the OWASP Top 10.</span><span data-l="pt">RLS forçado em todas as tabelas, consultas com o token do próprio usuário e sessão em cookie <code>HttpOnly</code>. Revisado com base no OWASP Top 10.</span></span></li>
-            <li class="keypoint"><span class="keypoint__title"><span data-l="en">Layered architecture</span><span data-l="pt">Arquitetura em camadas</span></span><span class="keypoint__text"><span data-l="en">Screens → typed API client → REST API → services → pure domain rules → data. The same Zod schemas validate the form and the request.</span><span data-l="pt">Telas → cliente tipado → API REST → serviços → regras de domínio puras → dados. Os mesmos schemas Zod validam o formulário e a requisição.</span></span></li>
+            <li class="keypoint"><span class="keypoint__title"><span data-l="en">Security first</span><span data-l="pt">Segurança como prioridade</span></span><span class="keypoint__text"><span data-l="en">Every change is reviewed and tested for security, guided by the OWASP Top 10.</span><span data-l="pt">Toda alteração é revisada e testada quanto à segurança, tendo o OWASP Top 10 como referência.</span></span></li>
+            <li class="keypoint"><span class="keypoint__title"><span data-l="en">Layered architecture</span><span data-l="pt">Arquitetura em camadas</span></span><span class="keypoint__text"><span data-l="en">Each layer has a single responsibility and only knows the one below it.</span><span data-l="pt">Cada camada tem uma única responsabilidade e só conhece a camada abaixo.</span></span></li>
             <li class="keypoint"><span class="keypoint__title"><span data-l="en">Delivery discipline</span><span data-l="pt">Disciplina de entrega</span></span><span class="keypoint__text"><span data-l="en">Lint, type check, tests, dependency audit and build on every push; semantic versioning, Conventional Commits and a changelog.</span><span data-l="pt">Lint, tipos, testes, auditoria de dependências e build a cada push; versionamento semântico, Conventional Commits e changelog.</span></span></li>
           </ul>
         </section>
@@ -100,7 +101,7 @@
         <section class="block" id="context">
           <div class="block__head reveal"><span class="block__num" aria-hidden="true"></span><h2 class="block__title"><span data-l="en">Context and problem</span><span data-l="pt">Contexto e problema</span></h2></div>
           <div class="prose reveal">
-            <p class="lead"><span data-l="en">Personal finances live in different places: what was paid, what is due, recurring bills, cards and goals. The goal was one place for all of it, for a closed group, where nobody, not even the administrator, can read anyone else's numbers.</span><span data-l="pt">As finanças pessoais ficam espalhadas: o que foi pago, o que vai vencer, contas recorrentes, cartões e metas. O objetivo era reunir tudo num só lugar, para um grupo fechado, sem que ninguém, nem o administrador, leia os números de outra pessoa.</span></p>
+            <p class="lead"><span data-l="en">Personal finances live in different places: what was paid, what is due, recurring bills, cards and goals. The goal was to bring it all together in one place.</span><span data-l="pt">As finanças pessoais ficam espalhadas: o que foi pago, o que vai vencer, contas recorrentes, cartões e metas. O objetivo era reunir tudo num só lugar.</span></p>
           </div>
         </section>
 
@@ -126,24 +127,9 @@
         <section class="block" id="architecture">
           <div class="block__head reveal"><span class="block__num" aria-hidden="true"></span><h2 class="block__title"><span data-l="en">Architecture</span><span data-l="pt">Arquitetura</span></h2></div>
           <div class="prose reveal" style="margin-bottom:28px">
-            <p><span data-l="en">Front-end and API share one Next.js project; each layer only knows the one below.</span><span data-l="pt">Front-end e API ficam no mesmo projeto Next.js; cada camada só conhece a de baixo.</span></p>
+            <p><span data-l="en"><strong>Layered architecture</strong>: front-end and REST API share one Next.js project, and each layer only knows the one below it.</span><span data-l="pt"><strong>Arquitetura em camadas</strong>: front-end e API REST ficam no mesmo projeto Next.js, e cada camada só conhece a de baixo.</span></p>
+            <p><span data-l="en"><strong>Security</strong> is part of the process, not a final step: every change is reviewed and tested for security, using the OWASP Top 10 as the reference.</span><span data-l="pt"><strong>Segurança</strong> faz parte do processo, não é uma etapa final: toda alteração é revisada e testada quanto à segurança, tendo o OWASP Top 10 como referência.</span></p>
           </div>
-          <figure class="diagram reveal">
-            <div class="flow">
-              <div class="flow__step"><span class="flow__name"><span data-l="en">Screens</span><span data-l="pt">Telas</span></span><span class="flow__desc"><span data-l="en">React components that only call the typed API client</span><span data-l="pt">Componentes React que só chamam o cliente tipado da API</span></span></div>
-              <div class="flow__step flow__step--accent"><span class="flow__name">API REST /api/v1</span><span class="flow__desc"><span data-l="en">Router, session, CSRF check, access rules and error mapping</span><span data-l="pt">Roteador, sessão, verificação de CSRF, regras de acesso e tradução de erros</span></span></div>
-              <div class="flow__step"><span class="flow__name"><span data-l="en">Services</span><span data-l="pt">Serviços</span></span><span class="flow__desc"><span data-l="en">Authentication, administration and finance</span><span data-l="pt">Autenticação, administração e finanças</span></span></div>
-              <div class="flow__step"><span class="flow__name"><span data-l="en">Domain</span><span data-l="pt">Domínio</span></span><span class="flow__desc"><span data-l="en">Pure business rules, shared by the screens and the API</span><span data-l="pt">Regras de negócio puras, compartilhadas entre telas e API</span></span></div>
-              <div class="flow__step"><span class="flow__name"><span data-l="en">Data</span><span data-l="pt">Dados</span></span><span class="flow__desc"><span data-l="en">Supabase driver using the user's own token, or an in-memory driver for demos</span><span data-l="pt">Driver Supabase com o token do próprio usuário, ou driver em memória para demonstração</span></span></div>
-              <div class="flow__step flow__step--accent"><span class="flow__name">PostgreSQL</span><span class="flow__desc"><span data-l="en">Tables, CHECK constraints, Row Level Security and database functions</span><span data-l="pt">Tabelas, CHECKs, Row Level Security e funções do banco</span></span></div>
-            </div>
-            <div class="flow__side">
-              <div class="flow__node"><strong>Supabase Auth</strong><span data-l="en">Passwords hashed with bcrypt</span><span data-l="pt">Senhas com hash bcrypt</span></div>
-              <div class="flow__node"><strong>Vercel</strong><span data-l="en">Hosting for app and API</span><span data-l="pt">Hospedagem do app e da API</span></div>
-              <div class="flow__node"><strong>GitHub Actions</strong><span data-l="en">Lint, types, tests, audit and build on every push</span><span data-l="pt">Lint, tipos, testes, auditoria e build a cada push</span></div>
-            </div>
-            <figcaption class="diagram__caption"><span data-l="en">Request path from the screen to the database.</span><span data-l="pt">Caminho de uma requisição, da tela até o banco.</span></figcaption>
-          </figure>
           <ul class="stack-list reveal">
             <li class="stack-row"><span class="stack-row__title"><span data-l="en">Interface</span><span data-l="pt">Interface</span></span><ul class="stack-row__items"><li>Next.js 16 (App Router)</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li><li>shadcn/ui</li><li>Recharts</li></ul></li>
             <li class="stack-row"><span class="stack-row__title"><span data-l="en">Validation</span><span data-l="pt">Validação</span></span><ul class="stack-row__items"><li>Zod</li><li>React Hook Form</li></ul></li>
@@ -164,6 +150,14 @@
             <li><span data-l="en">Database schema, migrations and RLS policies.</span><span data-l="pt">Esquema do banco, migrações e políticas de RLS.</span></li>
             <li><span data-l="en">OWASP Top 10 review, automated tests and CI.</span><span data-l="pt">Revisão OWASP Top 10, testes automatizados e CI.</span></li>
           </ul>
+        </section>
+
+        <section class="block" id="ai">
+          <div class="block__head reveal"><span class="block__num" aria-hidden="true"></span><h2 class="block__title"><span data-l="en">Use of AI</span><span data-l="pt">Uso de inteligência artificial</span></h2></div>
+          <div class="prose reveal">
+            <p><span data-l="en">I used AI as a support tool in the planning stage: to compare stack options, weigh trade-offs and question my own ideas before committing to them. It worked like a sparring partner for thinking, not as the author of the project.</span><span data-l="pt">Usei inteligência artificial como ferramenta de apoio na fase de planejamento: para comparar opções de stack, pesar trade-offs e questionar as minhas próprias ideias antes de me comprometer com elas. Ela funcionou como um parceiro de discussão, não como autora do projeto.</span></p>
+            <p><span data-l="en">The decisions were mine: the problem, the scope, the architecture, the business rules and the security criteria came from my own analysis and were validated by me. Every suggestion was evaluated, adapted or discarded based on what made sense for the project, and I understand and can explain every part of what was built.</span><span data-l="pt">As decisões foram minhas: o problema, o escopo, a arquitetura, as regras de negócio e os critérios de segurança partiram da minha análise e foram validados por mim. Cada sugestão foi avaliada, adaptada ou descartada conforme o que fazia sentido para o projeto, e entendo e sei explicar cada parte do que foi construído.</span></p>
+          </div>
         </section>
 
         <section class="block" id="challenges">
@@ -218,10 +212,7 @@
             <button class="btn btn--primary" id="readme-toggle" type="button" aria-expanded="false" aria-controls="readme">
               <span class="if-closed"><span data-l="en">Read the README</span><span data-l="pt">Ler o README</span></span>
               <span class="if-open"><span data-l="en">Hide the README</span><span data-l="pt">Ocultar o README</span></span>
-            </button>
-            <a class="btn btn--ghost" href="README.md" data-l="en">README.md</a>
-            <a class="btn btn--ghost" href="README.pt-BR.md" data-l="pt">README.pt-BR.md</a>
-          </div>
+            </button>          </div>
           <article class="readme" id="readme" hidden data-src-en="README.md" data-src-pt="README.pt-BR.md" aria-live="polite"></article>
         </section>
       </div>
