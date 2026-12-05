@@ -79,6 +79,7 @@
           <li><a class="toc__link" href="#features"><span data-l="en">Features</span><span data-l="pt">Funcionalidades</span></a></li>
           <li><a class="toc__link" href="#architecture"><span data-l="en">Architecture</span><span data-l="pt">Arquitetura</span></a></li>
           <li><a class="toc__link" href="#contribution"><span data-l="en">Contribution</span><span data-l="pt">Contribuição</span></a></li>
+          <li><a class="toc__link" href="#ai"><span data-l="en">Use of AI</span><span data-l="pt">Uso de IA</span></a></li>
           <li><a class="toc__link" href="#challenges"><span data-l="en">Challenges</span><span data-l="pt">Desafios</span></a></li>
           <li><a class="toc__link" href="#results"><span data-l="en">Results</span><span data-l="pt">Resultados</span></a></li>
           <li><a class="toc__link" href="#docs"><span data-l="en">Technical docs</span><span data-l="pt">Documentação</span></a></li>
@@ -88,7 +89,7 @@
       <div class="case-content">
         <section class="block" id="highlights">
           <div class="block__head reveal"><span class="block__num" aria-hidden="true"></span><h2 class="block__title"><span data-l="en">At a glance</span><span data-l="pt">Em destaque</span></h2></div>
-          <div class="figures reveal"><div class="figure"><span class="figure__value">94</span><span class="figure__label"><span data-l="en">automated tests (55 pytest + 39 Jasmine)</span><span data-l="pt">testes automatizados (55 pytest + 39 Jasmine)</span></span></div><div class="figure"><span class="figure__value">~2</span><span class="figure__label"><span data-l="en">weeks for the first version</span><span data-l="pt">semanas para a primeira versão</span></span></div><div class="figure"><span class="figure__value">320px</span><span class="figure__label"><span data-l="en">narrowest width without horizontal scroll</span><span data-l="pt">menor largura sem rolagem horizontal</span></span></div></div>
+          <div class="figures reveal"><div class="figure"><span class="figure__value">94</span><span class="figure__label"><span data-l="en">automated tests (55 pytest + 39 Jasmine)</span><span data-l="pt">testes automatizados (55 pytest + 39 Jasmine)</span></span></div><div class="figure"><span class="figure__value">~2</span><span class="figure__label"><span data-l="en">weeks for the first version</span><span data-l="pt">semanas para a primeira versão</span></span></div></div>
           <ul class="keypoints reveal">
             <li class="keypoint"><span class="keypoint__title"><span data-l="en">Full stack, two ecosystems</span><span data-l="pt">Full stack, dois ecossistemas</span></span><span class="keypoint__text"><span data-l="en">Angular 17 with standalone components and signals; Flask 3 with Pydantic, SQLAlchemy and Alembic migrations.</span><span data-l="pt">Angular 17 com componentes standalone e signals; Flask 3 com Pydantic, SQLAlchemy e migrações Alembic.</span></span></li>
             <li class="keypoint"><span class="keypoint__title"><span data-l="en">Privacy by design (LGPD)</span><span data-l="pt">Privacidade desde o desenho (LGPD)</span></span><span class="keypoint__text"><span data-l="en">Honeypot, per-IP rate limit, strict validation, restricted CORS and logs without personal data.</span><span data-l="pt">Honeypot, limite de envios por IP, validação estrita, CORS restrito e logs sem dados pessoais.</span></span></li>
@@ -117,7 +118,6 @@
             <li class="row"><span class="row__title"><span data-l="en">Catalog</span><span data-l="pt">Catálogo</span></span><span class="row__text"><span data-l="en">Accent-insensitive search, category filter and loading, error and empty states.</span><span data-l="pt">Busca que ignora acentos, filtro por categoria e estados de carregamento, erro e vazio.</span></span></li>
             <li class="row"><span class="row__title"><span data-l="en">Quote form</span><span data-l="pt">Formulário de orçamento</span></span><span class="row__text"><span data-l="en">Inline validation, server field errors in place and no double submission.</span><span data-l="pt">Validação junto aos campos, erros do servidor no lugar e sem envio duplicado.</span></span></li>
             <li class="row"><span class="row__title"><span data-l="en">Admin area</span><span data-l="pt">Área administrativa</span></span><span class="row__text"><span data-l="en">Read-only contacts, 20 per page, with search and product filter.</span><span data-l="pt">Contatos somente leitura, 20 por página, com busca e filtro por produto.</span></span></li>
-            <li class="row"><span class="row__title"><span data-l="en">Brand and motion</span><span data-l="pt">Marca e movimento</span></span><span class="row__text"><span data-l="en">Light and dark themes and an isometric background of parts being printed.</span><span data-l="pt">Temas claro e escuro e um fundo isométrico de peças sendo impressas.</span></span></li>
           </ul>
         </section>
 
@@ -135,7 +135,6 @@
             <div class="flow__side">
               <div class="flow__node"><strong>CLI</strong><span data-l="en">Create the schema, load demo data, back up, generate the admin token</span><span data-l="pt">Criar o esquema, carregar dados demo, fazer backup, gerar o token do admin</span></div>
               <div class="flow__node"><strong><span data-l="en">Tests</span><span data-l="pt">Testes</span></strong>pytest · Jasmine · Karma</div>
-              <div class="flow__node"><strong><span data-l="en">Illustrations</span><span data-l="pt">Ilustrações</span></strong><span data-l="en">Isometric SVGs generated by a Python script</span><span data-l="pt">SVGs isométricos gerados por um script Python</span></div>
             </div>
             <figcaption class="diagram__caption"><span data-l="en">From the Angular page to the SQLite file.</span><span data-l="pt">Da página Angular até o arquivo SQLite.</span></figcaption>
           </figure>
@@ -157,6 +156,14 @@
             <li><span data-l="en">Layered Flask API, Pydantic validation, migrations and CLI tools.</span><span data-l="pt">API em Flask em camadas, validação com Pydantic, migrações e comandos de CLI.</span></li>
             <li><span data-l="en">Automated tests on both sides and manual checks across widths and themes.</span><span data-l="pt">Testes automatizados nos dois lados e verificações manuais em várias larguras e temas.</span></li>
           </ul>
+        </section>
+
+        <section class="block" id="ai">
+          <div class="block__head reveal"><span class="block__num" aria-hidden="true"></span><h2 class="block__title"><span data-l="en">Use of AI</span><span data-l="pt">Uso de inteligência artificial</span></h2></div>
+          <div class="prose reveal">
+            <p><span data-l="en">I used AI as a support tool during development: to compare approaches between Angular and Flask, weigh trade-offs and review my own ideas before committing to them. It worked like a sparring partner for thinking, not as the author of the project.</span><span data-l="pt">Usei inteligência artificial como ferramenta de apoio no desenvolvimento: para comparar abordagens entre Angular e Flask, pesar trade-offs e revisar as minhas próprias ideias antes de me comprometer com elas. Ela funcionou como um parceiro de discussão, não como autora do projeto.</span></p>
+            <p><span data-l="en">The decisions were mine: the problem, the scope, the architecture and the rules came from my own analysis and were validated by me. Every suggestion was evaluated, adapted or discarded based on what made sense for the project, and I understand and can explain every part of what was built.</span><span data-l="pt">As decisões foram minhas: o problema, o escopo, a arquitetura e as regras partiram da minha análise e foram validados por mim. Cada sugestão foi avaliada, adaptada ou descartada conforme o que fazia sentido para o projeto, e entendo e sei explicar cada parte do que foi construído.</span></p>
+          </div>
         </section>
 
         <section class="block" id="challenges">
@@ -188,7 +195,6 @@
               <ul class="bullets">
                 <li><span data-l="en">Complete flow from catalog to quote, saved with the product linked.</span><span data-l="pt">Fluxo completo do catálogo ao orçamento, gravado com o produto vinculado.</span></li>
                 <li><span data-l="en">Offline API behavior verified: errors shown and typed data kept.</span><span data-l="pt">Comportamento com a API fora do ar verificado: erros exibidos e dados mantidos.</span></li>
-                <li><span data-l="en">Layout checked from 320 to 1280 px in both themes.</span><span data-l="pt">Layout verificado de 320 a 1280 px nos dois temas.</span></li>
               </ul>
             </div>
             <div>
@@ -212,8 +218,6 @@
               <span class="if-closed"><span data-l="en">Read the README</span><span data-l="pt">Ler o README</span></span>
               <span class="if-open"><span data-l="en">Hide the README</span><span data-l="pt">Ocultar o README</span></span>
             </button>
-            <a class="btn btn--ghost" href="README.md" data-l="en">README.md</a>
-            <a class="btn btn--ghost" href="README.pt-BR.md" data-l="pt">README.pt-BR.md</a>
           </div>
           <article class="readme" id="readme" hidden data-src-en="README.md" data-src-pt="README.pt-BR.md" aria-live="polite"></article>
         </section>
