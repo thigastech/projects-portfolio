@@ -9,8 +9,10 @@ The source code of each project lives in its own private repository; this reposi
 | --- | --- | --- | --- |
 | Finansee | Full-stack | [finansee/](finansee/) | [README](finansee/README.md) |
 | Cypress 2.0 | QA automation | [cypress-2-0/](cypress-2-0/) | [README](cypress-2-0/README.md) |
-| MinhaEscala | Mobile-first | [minhaescala/](minhaescala/) | [README](minhaescala/README.md) |
-| SOLID | Landing page + API | [solid/](solid/) | [README](solid/README.md) |
+
+### Discontinued projects
+
+Two projects that were previously listed here, **MinhaEscala** and **SOLID**, were discontinued because the clients did not follow up, and their pages and documentation were removed from this repository.
 
 ## How it fits together
 
@@ -42,8 +44,6 @@ projects-portfolio/
 │   ├── README.pt-BR.md        technical documentation (Portuguese)
 │   └── assets/                project images and diagrams cleared for publication
 ├── cypress-2-0/               same structure
-├── minhaescala/               same structure
-├── solid/                     same structure
 └── .nojekyll                  serves README files as-is on GitHub Pages
 ```
 
@@ -75,7 +75,7 @@ Then open <http://localhost:8080>. Any static server works (for example `python 
 
 ## Adding a project
 
-1. Copy one project folder (for example `solid/`) and rename it with the new project's slug.
+1. Copy one project folder (for example `cypress-2-0/`) and rename it with the new project's slug.
 2. Update `index.html`: texts in both languages, facts, figures, the use of AI section and the previous/next links.
 3. Write `README.md` and `README.pt-BR.md` following the same sections, including "Use of AI".
 4. Replace `assets/icon.svg` and add only images cleared for publication.
@@ -108,6 +108,17 @@ For projects tied to a company, internship, client or institution, confirm befor
 
 ## Português
 
+### Projetos
+
+| Projeto | Categoria | Página | Documentação técnica |
+| --- | --- | --- | --- |
+| Finansee | Full-stack | [finansee/](finansee/) | [README](finansee/README.md) |
+| Cypress 2.0 | Automação de testes | [cypress-2-0/](cypress-2-0/) | [README](cypress-2-0/README.md) |
+
+### Projetos encerrados
+
+Dois projetos que estavam listados aqui, **MinhaEscala** e **SOLID**, foram encerrados por falta de seguimento dos clientes, e suas páginas e documentação foram removidas deste repositório.
+
 ### Como as partes se conectam
 
 O portfólio principal leva o visitante, pelo botão "View Project", à página do projeto neste repositório (GitHub Pages). Cada página traz a apresentação visual (`index.html`) e, dentro dela, a documentação técnica (`README.md` ou `README.pt-BR.md`).
@@ -138,7 +149,7 @@ Depois, abra <http://localhost:8080>. Qualquer servidor estático funciona (por 
 
 ### Adicionar um projeto
 
-1. Copie a pasta de um projeto (por exemplo `solid/`) e renomeie com o slug do novo projeto.
+1. Copie a pasta de um projeto (por exemplo `cypress-2-0/`) e renomeie com o slug do novo projeto.
 2. Atualize o `index.html`: textos nos dois idiomas, ficha, números, a seção de uso de IA e os links de anterior/próximo.
 3. Escreva o `README.md` e o `README.pt-BR.md` com as mesmas seções, incluindo "Uso de inteligência artificial".
 4. Troque o `assets/icon.svg` e inclua só imagens liberadas para divulgação.

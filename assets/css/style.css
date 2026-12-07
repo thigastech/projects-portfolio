@@ -222,14 +222,6 @@ code { font-family: var(--mono); font-size: .86em; padding: .1em .4em; border-ra
 .i-check { stroke-dasharray: 30; }
 .project:hover .i-check { animation: draw .7s var(--ease-out) both; }
 @keyframes draw { from { stroke-dashoffset: 30; } }
-.i-note { transform-box: fill-box; transform-origin: bottom center; }
-.project:hover .i-note { animation: sway .8s var(--ease-in-out); }
-@keyframes sway { 30% { transform: rotate(-10deg); } 70% { transform: rotate(8deg); } }
-.i-blk { transform-box: fill-box; transform-origin: left; }
-.project:hover .i-blk { animation: build .5s var(--ease-out) both; }
-.project:hover .i-blk:nth-of-type(2) { animation-delay: .08s; }
-.project:hover .i-blk:nth-of-type(3) { animation-delay: .16s; }
-@keyframes build { from { transform: scaleX(0); } }
 
 /* =========================================================
    Página de projeto
@@ -365,7 +357,7 @@ code { font-family: var(--mono); font-size: .86em; padding: .1em .4em; border-ra
 .pager__link:hover { border-color: var(--salmon-line); transform: translateY(-3px); }
 .pager__label { font-size: .875rem; color: var(--muted); }
 .pager__title { font-size: 1.25rem; font-weight: 600; }
-.pager__link--next { text-align: right; }
+.pager__link--next { grid-column: 2; text-align: right; }
 
 /* ---------- Rodapé ---------- */
 .footer { border-top: 1px solid var(--line-2); padding-block: 28px; font-size: .95rem; color: var(--muted); }
@@ -395,7 +387,7 @@ code { font-family: var(--mono); font-size: .86em; padding: .1em .4em; border-ra
   .figure:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line-2); }
   .figure:nth-child(n + 3) { border-top: 1px solid var(--line-2); }
   .pager { grid-template-columns: minmax(0, 1fr); }
-  .pager__link--next { text-align: left; }
+  .pager__link--next { grid-column: auto; text-align: left; }
   .facts__row { grid-template-columns: 6.5rem minmax(0, 1fr); }
 }
 
