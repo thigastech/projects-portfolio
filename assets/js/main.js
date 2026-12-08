@@ -14,7 +14,7 @@
   "use strict";
 
   /* Endereço do portfólio principal. Ajuste quando ele for publicado. */
-  const PORTFOLIO_URL = "https://thigastech.github.io/portfolio/";
+  const PORTFOLIO_URL = "https://thigastech.vercel.app/";
 
   const LANG_KEY = "portfolio-lang";
   const LANGS = ["en", "pt"];
